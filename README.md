@@ -26,4 +26,4 @@
 Ready to improve your game? Get the latest version of the simulator from the official releases page:
 
 👉 **[Download from Releases](../../releases)**
-                                                   
+                                                    
